@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-11-28T13:36:33.246Z",
+  "lastUpdated": "2026-12-01T04:55:55.464Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -177,6 +177,23 @@
               "runtime": "2 ms",
               "memory": "47.2 MB",
               "githubPath": "LeetCode/Array/Move Zeroes/"
+            }
+          }
+        },
+        "max-consecutive-ones": {
+          "questionId": "485",
+          "title": "Max Consecutive Ones",
+          "titleSlug": "max-consecutive-ones",
+          "difficulty": "Easy",
+          "tags": [
+            "Array"
+          ],
+          "solutions": {
+            "java": {
+              "syncedAt": 1796100955464,
+              "runtime": "3 ms",
+              "memory": "51.9 MB",
+              "githubPath": "LeetCode/Array/Max Consecutive Ones/"
             }
           }
         }
