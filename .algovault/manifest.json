@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-02T11:22:32.899Z",
+  "lastUpdated": "2026-12-02T11:24:04.174Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -215,6 +215,27 @@
               "runtime": "2 ms",
               "memory": "44.8 MB",
               "githubPath": "LeetCode/Array/Intersection of Two Arrays/"
+            }
+          }
+        },
+        "intersection-of-two-arrays-ii": {
+          "questionId": "350",
+          "title": "Intersection of Two Arrays II",
+          "titleSlug": "intersection-of-two-arrays-ii",
+          "difficulty": "Easy",
+          "tags": [
+            "Array",
+            "Hash Table",
+            "Two Pointers",
+            "Binary Search",
+            "Sorting"
+          ],
+          "solutions": {
+            "java": {
+              "syncedAt": 1796210644174,
+              "runtime": "3 ms",
+              "memory": "44.3 MB",
+              "githubPath": "LeetCode/Array/Intersection of Two Arrays II/"
             }
           }
         }

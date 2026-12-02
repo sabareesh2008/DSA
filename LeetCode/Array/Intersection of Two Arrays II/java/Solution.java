@@ -1,0 +1,38 @@
+
+import java.util.*;
+
+class Solution {
+    public int[] intersect(int[] nums1, int[] nums2) {
+
+        HashMap<Integer, Integer> map = new HashMap<>();
+
+        ArrayList<Integer> result = new ArrayList<>();
+
+        // Step 1: Count frequency of nums1
+        for (int num : nums1) {
+
+            map.put(num, map.getOrDefault(num, 0) + 1);
+        }
+
+        // Step 2: Check nums2
+        for (int num : nums2) {
+
+            if (map.getOrDefault(num, 0) > 0) {
+
+                result.add(num);
+
+                map.put(num, map.get(num) - 1);
+            }
+        }
+
+        // Step 3: Convert ArrayList to int[]
+        int[] answer = new int[result.size()];
+
+        for (int i = 0; i < result.size(); i++) {
+
+            answer[i] = result.get(i);
+        }
+
+        return answer;
+    }
+}
